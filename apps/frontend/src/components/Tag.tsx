@@ -1,4 +1,4 @@
-type TagVariant = 'default' | 'success' | 'warning' | 'danger' | 'info' | 'violet';
+export type TagVariant = 'default' | 'success' | 'warning' | 'danger' | 'info' | 'violet';
 
 type TagProps = {
   children: React.ReactNode;
