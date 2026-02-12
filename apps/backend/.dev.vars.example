@@ -1,0 +1,7 @@
+# Variables de desarrollo local para wrangler dev
+# Este archivo NO debe ser commiteado al repo (.gitignore)
+
+ADMIN_API_KEY=dev-admin-key-12345
+FIREBASE_PROJECT_ID=your-project-id-here
+FIREBASE_CLIENT_EMAIL=firebase-adminsdk@your-project.iam.gserviceaccount.com
+FIREBASE_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\nPASTE_YOUR_PRIVATE_KEY_HERE\n-----END PRIVATE KEY-----\n"

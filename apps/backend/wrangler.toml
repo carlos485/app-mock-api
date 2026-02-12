@@ -1,0 +1,38 @@
+name = "api-mocks-backend"
+main = "src/index.ts"
+compatibility_date = "2024-11-27"
+
+# Node.js compatibility para Firebase Admin
+compatibility_flags = ["nodejs_compat"]
+
+# Variables públicas (no sensibles)
+[vars]
+ENVIRONMENT = "development"
+ALLOWED_ORIGINS = "http://localhost:5173,http://localhost:3000"
+
+# Variables secretas (configurar con: wrangler secret put <NOMBRE>)
+# 
+# IMPORTANTE: Ejecuta estos comandos para configurar los secrets:
+# 
+# wrangler secret put ADMIN_API_KEY
+# wrangler secret put FIREBASE_PROJECT_ID
+# wrangler secret put FIREBASE_CLIENT_EMAIL
+# wrangler secret put FIREBASE_PRIVATE_KEY
+#
+# Opcionalmente (para auth de admin por UID):
+# wrangler secret put ADMIN_UIDS
+
+
+# Configuración de desarrollo
+[env.development]
+vars = { ENVIRONMENT = "development" }
+
+# Configuración de staging
+[env.staging]
+name = "api-mocks-backend-staging"
+vars = { ENVIRONMENT = "staging" }
+
+# Configuración de producción
+[env.production]
+name = "api-mocks-backend-production"
+vars = { ENVIRONMENT = "production" }
